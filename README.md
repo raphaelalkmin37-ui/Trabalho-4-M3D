@@ -9,7 +9,7 @@
 ## Integrantes
 
 - Raphael Alkmin (raphaelalkmin37-ui - raphaelalkmin37@gmail.com)
-- João Pedro Velho Gil (joaovgil - E-mail GitHub
+- João Pedro Velho Gil (joaovgil - joaopedrogil13072006@gmail.com)
 
 ## Professor
 
